@@ -3,8 +3,12 @@ class Solution:
         """
         Do not return anything, modify nums in-place instead.
         """
-        for i in range(len(nums)):
-            for j in range(i+1,len(nums)):
-                if nums[i]>nums[j]:
-                    nums[i],nums[j]=nums[j],nums[i]
-        return nums
+        x=[0]*3
+        for i in range(0,len(nums)):
+            x[nums[i]]+=1
+        j=0
+        for i in range(0,len(x)):
+            while x[i]>0:
+                nums[j]=i
+                j+=1
+                x[i]-=1
