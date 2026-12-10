@@ -9,6 +9,6 @@ class Solution:
                 mini = min(mini, right - left + 1)
                 total -= nums[left]
                 left += 1
-        if mini == float('inf'):
+        if mini==float('inf'):
             return 0
         return mini
