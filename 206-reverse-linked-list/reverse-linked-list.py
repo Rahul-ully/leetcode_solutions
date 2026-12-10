@@ -1,10 +1,10 @@
 class Solution:
     def reverseList(self, head: ListNode | None) -> ListNode | None:
-        prev = None
-        temp = head
+        prev=None
+        temp=head
         while temp:
-            next_node = temp.next
-            temp.next = prev
-            prev = temp
-            temp = next_node
+            nn=temp.next
+            temp.next=prev
+            prev=temp
+            temp=nn
         return prev
