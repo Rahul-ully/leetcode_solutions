@@ -5,10 +5,11 @@ class Solution(object):
         :type target: int
         :rtype: List[int]
         """
+        d={}
         for i in range(len(nums)):
-            for j in range(len(nums)):
-                if nums[i]+nums[j]==target and i!=j:
-                    return i,j
-                
-
+            x=target-nums[i]
+            if x in d:
+                return [d[x],i]     
+            d[nums[i]]=i
+        
         
