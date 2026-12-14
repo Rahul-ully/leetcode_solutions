@@ -15,4 +15,3 @@ class Solution:
         left=self.minDepth(root.left)
         right=self.minDepth(root.right)
         return 1+min(left,right)
-        
